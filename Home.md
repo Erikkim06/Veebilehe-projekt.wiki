@@ -1,1 +1,2 @@
-Welcome to the Veebilehe-projekt wiki!
+# Welcome to the Veebilehe-projekt wiki!
+## Kasutatud Javascript
